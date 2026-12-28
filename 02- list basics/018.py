@@ -1,0 +1,7 @@
+print(bool('aaditya'))
+print(bool())
+print(bool(15))
+print(bool(16))
+print(bool(False))
+print(bool(1+2j))
+print(bool(0+0j))
