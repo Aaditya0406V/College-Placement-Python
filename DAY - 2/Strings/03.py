@@ -1,3 +1,4 @@
+#duplicate print
 name = "aadityavidhale"
 dict = {}
 for i in name:
@@ -6,5 +7,5 @@ for i in name:
     else:
         dict[i] = 1
 for k,v in dict.items():
-    if v>1:
-        print(k+" ->",v)
+    # if v>1:
+    print(k+" ->",v)
