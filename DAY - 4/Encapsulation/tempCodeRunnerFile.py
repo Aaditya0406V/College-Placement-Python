@@ -1,2 +1,2 @@
-print(self.a)
-        # print(self.__c)
+obj1.publicPolicy()
+obj1.__privatepolicy()
